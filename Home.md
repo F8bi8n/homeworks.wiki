@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Fortune-Teller
-Commit: a7062c4af98192ee4972d52d3c0ec80d0c27e45e
+Commit: 1af35a4c28c3a87fc56e987be6601885d5a87d9b
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -46,7 +46,6 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 You, the clever STL guru that eats UB for breakfast
-
 ```
 
 --------
@@ -86,7 +85,6 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 I, the clever coding beast that finds errors quicker than the compiler
-
 ```
 
 --------
