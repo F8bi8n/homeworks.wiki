@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Fortune-Teller
-Commit: 5aa1d30ee2fc086b8849f9a6409b53d93d9f4c11
+Commit: 099cfc3db54e4ec8225a8402f0278e072531ccd7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -25,7 +25,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the clever STL guru that  >;'
+You, the clever STL guru that eats UB for breakfast'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -45,7 +45,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-You, the clever STL guru that  >;
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
@@ -65,7 +65,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler'
+I, the clever coding beast that finds errors quicker than the compiler''
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -85,7 +85,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler
+I, the clever coding beast that finds errors quicker than the compiler'
 
 ```
 
