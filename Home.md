@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Fortune-Teller
-Commit: 099cfc3db54e4ec8225a8402f0278e072531ccd7
+Commit: 9c48bce00ace3645faa6f4d8215c62aca4556ece
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -46,7 +46,6 @@ Please enter the time of year when you were born:
 Please enter an adjective:
 Please enter another adjective:
 You, the clever STL guru that eats UB for breakfast
-
 ```
 
 --------
@@ -65,7 +64,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler''
+I, the clever coding beast that finds errors quicker than the compiler'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -85,8 +84,7 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-I, the clever coding beast that finds errors quicker than the compiler'
-
+I, the clever coding beast that finds errors quicker than the compiler
 ```
 
 --------
