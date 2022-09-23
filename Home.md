@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Guessing-Game
-Commit: b301d057d918b722da4645fb1fb231a35bfe9edc
+Commit: feb0c19bb1405d868c9abc3d92c45d065bbca93c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -21,30 +21,12 @@ Commit: b301d057d918b722da4645fb1fb231a35bfe9edc
 
 **`stderr`**
 ```apiblueprint
-Given input: ''
-Your output 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess:'
-Expected output: 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
+Timeout: command 'echo 1 1 1 | ./guessing_game' ran longer than 5.0 seconds
 ```
 
 **`stdout`**
 ```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess:
-
+None
 ```
 
 --------
@@ -56,40 +38,12 @@ Please provide the next guess:
 
 **`stderr`**
 ```apiblueprint
-Given input: ''
-Your output 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess:
-Your number is too small. Try again!
-Please provide the next guess:
-Your number is too big. Try again!
-Please provide the next guess:'
-Expected output: 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess: Your number is too small. Try again!
-Please provide the next guess: Your number is too big. Try again!
-Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
+Timeout: command 'echo 1 1 0 2 1 | ./guessing_game' ran longer than 5.0 seconds
 ```
 
 **`stdout`**
 ```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-I've generated a number. Try to guess it!
-Please provide the next guess:
-Your number is too small. Try again!
-Please provide the next guess:
-Your number is too big. Try again!
-Please provide the next guess:
-
+None
 ```
 
 --------
