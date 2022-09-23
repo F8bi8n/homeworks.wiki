@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Guessing-Game
-Commit: feb0c19bb1405d868c9abc3d92c45d065bbca93c
+Commit: 3624624f7a11d3a02ff5c367e66e0b5ec3472e81
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
