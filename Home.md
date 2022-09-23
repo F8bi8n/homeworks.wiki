@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Guessing-Game
-Commit: 1b332e98697a4a105ed572cccc96e4a62826ff19
+Commit: f3f41aeb419d3f9dc30fd307e91897c87f0b2daa
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -44,7 +44,6 @@ Please provide the smallest number:
 Please provide the largest number: 
 I've generated a number. Try to guess it!
 Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
-
 ```
 
 --------
@@ -85,7 +84,6 @@ I've generated a number. Try to guess it!
 Please provide the next guess: Your number is too small. Try again!
 Please provide the next guess: Your number is too big. Try again!
 Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
-
 ```
 
 --------
