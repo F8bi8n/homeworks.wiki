@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Guessing-Game
-Commit: af71d6bdce6b1be8c6f956e171887f9a8ce7b45a
+Commit: 1b332e98697a4a105ed572cccc96e4a62826ff19
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -27,7 +27,7 @@ I will generate a number and you will guess it!
 Please provide the smallest number: 
 Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!''
+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!''
 Expected output: 'Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
 Please provide the smallest number: 
@@ -43,7 +43,7 @@ I will generate a number and you will guess it!
 Please provide the smallest number: 
 Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!'
+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
 
 ```
 
@@ -62,9 +62,9 @@ I will generate a number and you will guess it!
 Please provide the smallest number: 
 Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:Your number is too small. Try again!
-Please provide the next guess:Your number is too big. Try again!
-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!''
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!''
 Expected output: 'Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
 Please provide the smallest number: 
@@ -82,9 +82,9 @@ I will generate a number and you will guess it!
 Please provide the smallest number: 
 Please provide the largest number: 
 I've generated a number. Try to guess it!
-Please provide the next guess:Your number is too small. Try again!
-Please provide the next guess:Your number is too big. Try again!
-Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!'
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
 
 ```
 
