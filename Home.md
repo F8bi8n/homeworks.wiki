@@ -1,7 +1,7 @@
 ```
 Author: FabianKuon
 Branch: feature/Guessing-Game
-Commit: 3624624f7a11d3a02ff5c367e66e0b5ec3472e81
+Commit: af71d6bdce6b1be8c6f956e171887f9a8ce7b45a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -21,12 +21,30 @@ Commit: 3624624f7a11d3a02ff5c367e66e0b5ec3472e81
 
 **`stderr`**
 ```apiblueprint
-Timeout: command 'echo 1 1 1 | ./guessing_game' ran longer than 5.0 seconds
+Given input: ''
+Your output 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!''
+Expected output: 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
 ```
 
 **`stdout`**
 ```
-None
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!'
+
 ```
 
 --------
@@ -38,12 +56,36 @@ None
 
 **`stderr`**
 ```apiblueprint
-Timeout: command 'echo 1 1 0 2 1 | ./guessing_game' ran longer than 5.0 seconds
+Given input: ''
+Your output 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess:Your number is too small. Try again!
+Please provide the next guess:Your number is too big. Try again!
+Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!''
+Expected output: 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
 ```
 
 **`stdout`**
 ```
-None
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess:Your number is too small. Try again!
+Please provide the next guess:Your number is too big. Try again!
+Please provide the next guess:You've done it! You guessed the number 1 in 3 guesses!'
+
 ```
 
 --------
